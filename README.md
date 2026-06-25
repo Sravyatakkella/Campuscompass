@@ -3,8 +3,6 @@ The Ultimate Fresher Guide — Amrita Vishwa Vidyapeetham, Amaravati
 
 Everything you wish someone told you on Day 1 — all in one place.
 
-Show Image
-
 🔗 Live Website
 View Campus Compass →https://campuss-compass-amrita-amaravati-sr.netlify.app
 
